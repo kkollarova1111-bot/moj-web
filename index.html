@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MG-Slovakia | Špičkové medicínske riešenia</title>
+    <meta name="description" content="Predaj a autorizovaný servis medicínskej techniky. Zameriavame sa na gynekológiu, urológiu a neurochirurgiu.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="#" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+                    <!-- SVG Logo S Hexagon -->
+                    <svg width="40" height="46" viewBox="0 0 40 46" fill="var(--color-primary)" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 19 0 L 2 9 L 2 27 L 19 36 L 19 23 L 9 17 L 9 14 L 19 8 Z" />
+                        <path d="M 23 20 L 33 26 L 33 31 L 23 36 L 23 46 L 38 38 L 38 18 L 23 10 Z" />
+                        <path d="M 23 1 L 33 7 L 33 13 L 23 7 Z" />
+                    </svg>
+                    <div style="display: flex; flex-direction: column; line-height: 1;">
+                        <span style="font-family: var(--font-heading); font-size: 1.8rem; letter-spacing: 1px; color: var(--color-primary);">MG</span>
+                        <span style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--color-primary);">Slovakia</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#odbory">Naše odbory</a></li>
+                    <li><a href="#servis">Servis a Podpora</a></li>
+                    <li><a href="#o-nas">O spoločnosti</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#konzultacia" class="btn btn-primary">Dohodnúť stretnutie</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero dark-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Autorizované medicínske technológie</span>
+                <h1>Vaša klinika si zaslúži technologického partnera, na ktorého sa dá spoľahnúť.</h1>
+                <p>MG-Slovakia prináša špičkové medicínske riešenia a 20-ročné skúsenosti v oblasti servisu zariadení pre gynekológiu, urológiu, neurochirurgiu a komplexný chod ambulancií.</p>
+                <div class="hero-buttons">
+                    <a href="#konzultacia" class="btn btn-primary btn-large">Dohodnúť stretnutie</a>
+                    <a href="#odbory" class="btn btn-secondary btn-large">Naša odbornosť</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="assets/neuro.png" alt="Zariadenie v klinike" class="hero-img">
+                <div class="hero-decor hexagon-shape"></div>
+            </div>
+        </div>
+        <div class="hero-pattern-bg"></div>
+    </section>
+
+
+    <!-- Value Proposition -->
+    <section class="features" id="o-nas">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Osobný prístup s dôrazom na vašu spokojnosť</h2>
+                <p>Spoluprácu zakladáme na osobnom kontakte – aby bolo navrhnuté riešenie stopercentne prispôsobené vašej klinike.</p>
+            </div>
+            <div class="grid grid-3 features-grid">
+                <div class="feature-card">
+                    <!-- Navrhnuty pattern SVG (Len Oranžová časť) -->
+                    <svg width="60" height="60" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" style="background:var(--color-primary); border-radius:12px; margin-bottom: 25px;">
+                        <g transform="translate(6, 2)">
+                            <path d="M 19 0 L 2 9 L 2 27 L 19 36 L 19 23 L 9 17 L 9 14 L 19 8 Z" fill="var(--color-accent-orange)"/>
+                            <path d="M 23 20 L 33 26 L 33 31 L 23 36 L 23 46 L 38 38 L 38 18 L 23 10 Z" fill="var(--color-accent-orange)"/>
+                            <path d="M 23 1 L 33 7 L 33 13 L 23 7 Z" fill="var(--color-accent-orange)"/>
+                        </g>
+                    </svg>
+                    <h3 style="margin-bottom: 0;">20+ rokov skúseností</h3>
+                </div>
+                <div class="feature-card active-card">
+                    <!-- Navrhnuty pattern SVG (Len Zelená časť) -->
+                    <svg width="60" height="60" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" style="background:transparent; border-radius:12px; margin-bottom: 25px;">
+                        <g transform="translate(6, 2)">
+                            <path d="M 19 0 L 2 9 L 2 27 L 19 36 L 19 23 L 9 17 L 9 14 L 19 8 Z" fill="var(--color-accent-green)"/>
+                            <path d="M 23 20 L 33 26 L 33 31 L 23 36 L 23 46 L 38 38 L 38 18 L 23 10 Z" fill="var(--color-accent-green)"/>
+                            <path d="M 23 1 L 33 7 L 33 13 L 23 7 Z" fill="var(--color-accent-green)"/>
+                        </g>
+                    </svg>
+                    <h3 style="margin-bottom: 0;">Individuálne riešenia</h3>
+                </div>
+                <div class="feature-card" id="servis">
+                    <!-- Navrhnuty pattern SVG (Len Ružová časť) -->
+                    <svg width="60" height="60" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" style="background:var(--color-primary); border-radius:12px; margin-bottom: 25px;">
+                        <g transform="translate(6, 2)">
+                            <path d="M 19 0 L 2 9 L 2 27 L 19 36 L 19 23 L 9 17 L 9 14 L 19 8 Z" fill="#FFA3E5"/>
+                            <path d="M 23 20 L 33 26 L 33 31 L 23 36 L 23 46 L 38 38 L 38 18 L 23 10 Z" fill="#FFA3E5"/>
+                            <path d="M 23 1 L 33 7 L 33 13 L 23 7 Z" fill="#FFA3E5"/>
+                        </g>
+                    </svg>
+                    <h3 style="margin-bottom: 0;">Zmluvný servis</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Kľúčové Odbory (Miesto produktového portfólia) -->
+    <section class="products dark-section" id="odbory">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Špecializujeme sa na 3 kľúčové odbory</h2>
+                <p>Každý odbor si vyžaduje špecifické a vysoko presné medicínske vybavenie, na ktoré sa môžete pri vašich pacientoch 100% spoľahnúť.</p>
+            </div>
+            
+            <div class="grid grid-3 products-grid mb-large">
+                <!-- Odbor 1 -->
+                <div class="cat-card">
+                    <div class="cat-content">
+                        <h3>Gynekológia</h3>
+                        <p>Poskytujeme špičkové diagnostické a operačné inštrumentárium. Precíznosť a spoľahlivosť, ktoré ocení každý špecialista a jeho pacientky.</p>
+                    </div>
+                </div>
+
+                <!-- Odbor 2 -->
+                <div class="cat-card">
+                    <div class="cat-content">
+                        <h3>Urológia</h3>
+                        <p>Zariadenia pre komfortné urologické vyšetrenia a invazívne aj neinvazívne laparoskopické zákroky spĺňajúce prísne európske štandardy.</p>
+                    </div>
+                </div>
+
+                <!-- Odbor 3 -->
+                <div class="cat-card">
+                    <div class="cat-content">
+                        <h3>Neurochirurgia</h3>
+                        <p>Technológie kde milimeter znamená obrovský rozdiel. Sme certifikovaným partnerom pokročilých navigačných a mechanických nástrojov.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-large">
+                <a href="#konzultacia" class="btn btn-primary btn-large">Radi s vami prediskutujeme vašu výbavu osobne</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Predaj Spotrebného Materiálu -->
+    <section class="light-section" id="predaj">
+        <div class="container text-center">
+            <div class="section-header">
+                <h2>Predaj zdravotníckeho materiálu</h2>
+                <p>Od sterilizačných roztokov a obalov po spotrebný elektrochirurgický materiál (napr. Bowa príslušenstvo). Postaráme sa o plynulé dopĺňanie vašich zásob podľa aktuálnych potrieb kliniky.</p>
+            </div>
+            <a href="#konzultacia" class="btn btn-outline">Objednať materiál</a>
+        </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip light-section">
+         <div class="container" style="padding-top: 2rem;">
+            <p class="trust-title">Zastupujeme a servisujeme svetové značky</p>
+            <div class="trust-logos">
+                <div class="trust-logo">Richard Wolf</div>
+                <div class="trust-logo">Melag</div>
+                <div class="trust-logo">Bowa</div>
+                <div class="trust-logo">Heinemann</div>
+                <div class="trust-logo">Meiko</div>
+            </div>
+         </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer dark-section" id="kontakt">
+        <div class="container grid grid-4">
+            <div class="footer-col">
+                <div class="logo-text"><strong>MG</strong> Slovakia</div>
+                <p class="footer-desc mt-small">Sme pripravení poskytnúť vám vysokú odbornosť a ľudský prístup od roku 2015.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Odbory</h4>
+                <ul>
+                    <li>Gynekológia</li>
+                    <li>Urológia</li>
+                    <li>Neurochirurgia</li>
+                    <li>Spotrebný sortiment</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kontaktujte Nás</h4>
+                <ul class="contact-list">
+                    <li><a href="mailto:info@mg-slovakia.sk">info@mg-slovakia.sk</a></li>
+                    <li><a href="tel:+421900111222">+421 900 111 222 (Všeobecné informácie)</a></li>
+                    <li><a href="tel:+421900333444">+421 900 333 444 (Servisné krízové číslo)</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" id="konzultacia">
+                <h4>Chcem zaslať podklady</h4>
+                <p class="mt-small" style="font-size: 0.9rem; color: rgba(255,255,255,0.7)">Prezentáciu produktov a ponuku realizujeme vždy prísne individuálne na základe požiadavky konkrétnej kliniky.</p>
+                <a href="mailto:info@mg-slovakia.sk" class="btn btn-outline-light mt-small">Napíšte nám e-mail</a>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 MG-Slovakia s.r.o. Všetky práva vyhradené.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

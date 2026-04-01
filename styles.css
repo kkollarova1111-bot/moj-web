@@ -1,0 +1,517 @@
+/* CSS Variables for Brand Identity */
+:root {
+    /* Brand Colors */
+    --color-primary: #373080;   /* Deep Blue / Purple */
+    --color-secondary: #F8F0E8; /* Cream / Bone White */
+    --color-accent-green: #24A681;
+    --color-accent-orange: #F2785C;
+    --color-accent-pink: #05D9D9; 
+
+    /* Typography - Updated as per requirements */
+    --font-heading: 'Marcellus', serif;
+    --font-body: 'Open Sans', sans-serif;
+
+    /* Spacing & Sizes */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 6rem;
+
+    --border-radius: 12px;
+    --border-radius-lg: 20px;
+    
+    --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-body);
+    color: #444;
+    background-color: var(--color-secondary);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .logo-text {
+    font-family: var(--font-heading);
+    font-weight: 400; /* Marcellus looks best regular */
+    letter-spacing: 0.5px;
+}
+
+.btn {
+    font-family: var(--font-body); /* Buttons better stay clean with Open Sans */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-sm);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mt-small { margin-top: var(--spacing-sm); }
+.mt-large { margin-top: var(--spacing-lg); }
+.mb-large { margin-bottom: var(--spacing-lg); }
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px; /* More elegant, sharp corners for medical B2B */
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+.btn-large {
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+}
+
+.btn-primary {
+    background-color: var(--color-accent-green);
+    color: white;
+    box-shadow: 0 4px 14px rgba(36, 166, 129, 0.2);
+}
+
+.btn-primary:hover {
+    background-color: #1a8a68;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(36, 166, 129, 0.3);
+}
+
+.btn-secondary {
+    background-color: var(--color-accent-orange);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #d1634b;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+}
+
+.btn-outline:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.btn-outline-light {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-outline-light:hover {
+    background-color: white;
+    color: var(--color-primary);
+}
+
+/* Sections */
+section {
+    padding: var(--spacing-xl) 0;
+}
+
+.dark-section {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.light-section {
+    background-color: var(--color-secondary);
+}
+
+/* Grid System */
+.grid {
+    display: grid;
+    gap: var(--spacing-md);
+}
+
+@media (min-width: 768px) {
+    .grid-2 { grid-template-columns: repeat(2, 1fr); gap: 3rem; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .grid-4 { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+}
+
+/* Header */
+.header {
+    background: rgba(248, 240, 232, 0.95);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(55, 48, 128, 0.1);
+    padding: 1.25rem 0;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 1.7rem;
+    color: var(--color-primary);
+    font-family: var(--font-body);
+}
+
+.logo-text strong {
+    font-weight: 800;
+    color: var(--color-accent-orange);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+@media (max-width: 900px) {
+    .main-nav {
+        display: none; /* simple mobile nav hide for demo */
+    }
+}
+
+
+.main-nav a {
+    color: var(--color-primary);
+    font-weight: 600;
+    position: relative;
+    font-size: 0.95rem;
+}
+
+.main-nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: var(--color-accent-green);
+    transition: var(--transition);
+}
+
+.main-nav a:hover::after {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    padding-top: 8rem;
+    padding-bottom: 6rem;
+    overflow: hidden;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+@media (min-width: 900px) {
+    .hero-container {
+        grid-template-columns: 1.2fr 1fr;
+    }
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(36, 166, 129, 0.15);
+    color: #4df2bd;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.hero-content h1 {
+    font-size: 3.8rem; /* Marcellus looks smaller, so bumping up */
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 2.5rem;
+    max-width: 550px;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-img {
+    border-radius: var(--border-radius);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    z-index: 2;
+    background: transparent;
+}
+
+.hero-pattern-bg {
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 900px;
+    height: 900px;
+    background-image: 
+        repeating-linear-gradient(45deg, 
+            transparent, 
+            transparent 60px, 
+            rgba(36, 166, 129, 0.03) 60px, 
+            rgba(36, 166, 129, 0.03) 120px);
+    z-index: 1;
+    border-radius: 50%;
+    filter: blur(60px);
+}
+
+/* Trust Strip */
+.trust-strip {
+    background-color: white;
+    padding: 2.5rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.trust-title {
+    text-align: center;
+    color: #888;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.trust-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .trust-logos {
+        gap: 4rem;
+    }
+}
+
+.trust-logo {
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: var(--color-accent-orange);
+    transition: var(--transition);
+    cursor: default;
+}
+
+.trust-logo:hover {
+    color: var(--color-primary);
+    transform: scale(1.05);
+}
+
+/* Value Prop / Features */
+.section-header {
+    margin-bottom: 4rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-header h2 {
+    font-size: 2.8rem;
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.dark-section .section-header h2 {
+    color: white;
+}
+
+.feature-card {
+    background: white;
+    padding: 3rem 2.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+    transition: var(--transition);
+    border: 1px solid rgba(0,0,0,0.04);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(55, 48, 128, 0.06);
+}
+
+.feature-card.active-card {
+    background: var(--color-primary);
+    color: white;
+}
+
+.feature-card.active-card h3 {
+    color: white;
+}
+
+.feature-card.active-card p {
+    color: rgba(255,255,255,0.85);
+}
+
+.feature-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    background-color: var(--color-secondary);
+}
+
+.icon-green { background-color: rgba(36, 166, 129, 0.1); border-left: 3px solid var(--color-accent-green); }
+.icon-orange { background-color: rgba(242, 120, 92, 0.1); border-left: 3px solid var(--color-accent-orange); }
+.icon-pink { background-color: rgba(5, 217, 217, 0.1); border-left: 3px solid var(--color-accent-pink); }
+
+.feature-card h3 {
+    font-size: 1.6rem;
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.feature-card p {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* Odbory (Products replacement) */
+
+.cat-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #443c94; /* Slightly lighter than sections */
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    color: white;
+    transition: var(--transition);
+    border: 1px solid rgba(255,255,255,0.05);
+    padding: 2rem 1rem;
+    text-align: center;
+    min-height: 250px;
+}
+
+.cat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    border-color: var(--color-accent-orange);
+}
+
+.cat-content {
+    padding: 1rem;
+}
+
+.cat-content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.75rem;
+    color: var(--color-accent-green); /* Use brand green for headers here */
+}
+
+.cat-content p {
+    color: rgba(255,255,255,0.8);
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+/* Footer */
+.footer {
+    padding-top: var(--spacing-xl);
+    padding-bottom: var(--spacing-lg);
+}
+.footer-col h4 {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.75rem;
+    color: rgba(255,255,255,0.6);
+    font-size: 0.95rem;
+}
+
+.contact-list li a {
+    color: white;
+}
+
+.contact-list li a:hover {
+    color: var(--color-accent-green);
+}
+
+.footer-desc {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.95rem;
+}
+
+.footer-bottom {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+    color: rgba(255,255,255,0.4);
+    font-size: 0.85rem;
+}
