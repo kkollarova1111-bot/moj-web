@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MG-Slovakia | Špičkové medicínske riešenia</title>
+    <meta name="description" content="Predaj a autorizovaný servis medicínskej techniky. Zameriavame sa na gynekológiu, urológiu a neurochirurgiu.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="#" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+                    <!-- SVG Logo S Hexagon -->
+                    <svg width="40" height="46" viewBox="0 0 40 46" fill="var(--color-primary)" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 19 0 L 2 9 L 2 27 L 19 36 L 19 23 L 9 17 L 9 14 L 19 8 Z" />
+                        <path d="M 23 20 L 33 26 L 33 31 L 23 36 L 23 46 L 38 38 L 38 18 L 23 10 Z" />
+                        <path d="M 23 1 L 33 7 L 33 13 L 23 7 Z" />
+                    </svg>
+                    <div style="display: flex; flex-direction: column; line-height: 1;">
+                        <span style="font-family: var(--font-heading); font-size: 1.8rem; letter-spacing: 1px; color: var(--color-primary);">MG</span>
+                        <span style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--color-primary);">Slovakia</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#odbory">Naše odbory</a></li>
+                    <li><a href="#servis">Servis a Podpora</a></li>
+                    <li><a href="#o-nas">O spoločnosti</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#konzultacia" class="btn btn-primary">Dohodnúť stretnutie</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero dark-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Autorizované medicínske technológie</span>
+                <h1>Vaša klinika si zaslúži technologického partnera, na ktorého sa dá spoľahnúť.</h1>
+                <p>MG-Slovakia prináša špičkové medicínske riešenia a 20-ročné skúsenosti v oblasti servisu zariadení pre gynekológiu, urológiu, neurochirurgiu a komplexný chod ambulancií.</p>
+                <div class="hero-buttons">
+                    <a href="#konzultacia" class="btn btn-primary btn-large">Dohodnúť stretnutie</a>
+                    <a href="#odbory" class="btn btn-secondary btn-large">Naša odbornosť</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="assets/neuro.png" alt="Zariadenie v klinike" class="hero-img">
+                <div class="hero-decor hexagon-shape"></div>
+            </div>
+        </div>
+        <div class="hero-pattern-bg"></div>
+    </section>
+
+
+    <!-- Value Proposition -->
+    <section class="features" id="o-nas">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Osobný prístup s dôrazom na vašu spokojnosť</h2>
+                <p>Spoluprácu zakladáme na osobnom kontakte – aby bolo navrhnuté riešenie stopercentne prispôsobené vašej klinike.</p>
+            </div>
+            <div class="grid grid-3 features-grid">
+                <div class="feature-card">
+                    <!-- Navrhnuty pattern SVG (Len Oranžová časť) -->
+                    <svg width="60" height="60" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" style="background:var(--color-primary); border-radius:12px; margin-bottom: 25px;">
+                        <g transform="translate(6, 2)">
+                            <path d="M 19 0 L 2 9 L 2 27 L 19 36 L 19 23 L 9 17 L 9 14 L 19 8 Z" fill="var(--color-accent-orange)"/>
+                            <path d="M 23 20 L 33 26 L 33 31 L 23 36 L 23 46 L 38 38 L 38 18 L 23 10 Z" fill="var(--color-accent-orange)"/>
+                            <path d="M 23 1 L 33 7 L 33 13 L 23 7 Z" fill="var(--color-accent-orange)"/>
+                        </g>
+                    </svg>
+                    <h3 style="margin-bottom: 0;">20+ rokov skúseností</h3>
+                </div>
+                <div class="feature-card active-card">
+                    <!-- Navrhnuty pattern SVG (Len Zelená časť) -->
+                    <svg width="60" height="60" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" style="background:transparent; border-radius:12px; margin-bottom: 25px;">
+                        <g transform="translate(6, 2)">
+                            <path d="M 19 0 L 2 9 L 2 27 L 19 36 L 19 23 L 9 17 L 9 14 L 19 8 Z" fill="var(--color-accent-green)"/>
+                            <path d="M 23 20 L 33 26 L 33 31 L 23 36 L 23 46 L 38 38 L 38 18 L 23 10 Z" fill="var(--color-accent-green)"/>
+                            <path d="M 23 1 L 33 7 L 33 13 L 23 7 Z" fill="var(--color-accent-green)"/>
+                        </g>
+                    </svg>
+                    <h3 style="margin-bottom: 0;">Individuálne riešenia</h3>
+                </div>
+                <div class="feature-card" id="servis">
+                    <!-- Navrhnuty pattern SVG (Len Ružová časť) -->
+                    <svg width="60" height="60" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" style="background:var(--color-primary); border-radius:12px; margin-bottom: 25px;">
+                        <g transform="translate(6, 2)">
+                            <path d="M 19 0 L 2 9 L 2 27 L 19 36 L 19 23 L 9 17 L 9 14 L 19 8 Z" fill="#FFA3E5"/>
+                            <path d="M 23 20 L 33 26 L 33 31 L 23 36 L 23 46 L 38 38 L 38 18 L 23 10 Z" fill="#FFA3E5"/>
+                            <path d="M 23 1 L 33 7 L 33 13 L 23 7 Z" fill="#FFA3E5"/>
+                        </g>
+                    </svg>
+                    <h3 style="margin-bottom: 0;">Zmluvný servis</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Kľúčové Odbory (Miesto produktového portfólia) -->
+    <section class="products dark-section" id="odbory">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Špecializujeme sa na 3 kľúčové odbory</h2>
+                <p>Každý odbor si vyžaduje špecifické a vysoko presné medicínske vybavenie, na ktoré sa môžete pri vašich pacientoch 100% spoľahnúť.</p>
+            </div>
+            
+            <div class="grid grid-3 products-grid mb-large">
+                <!-- Odbor 1 -->
+                <div class="cat-card">
+                    <div class="cat-content">
+                        <h3>Gynekológia</h3>
+                        <p>Poskytujeme špičkové diagnostické a operačné inštrumentárium. Precíznosť a spoľahlivosť, ktoré ocení každý špecialista a jeho pacientky.</p>
+                    </div>
+                </div>
+
+                <!-- Odbor 2 -->
+                <div class="cat-card">
+                    <div class="cat-content">
+                        <h3>Urológia</h3>
+                        <p>Zariadenia pre komfortné urologické vyšetrenia a invazívne aj neinvazívne laparoskopické zákroky spĺňajúce prísne európske štandardy.</p>
+                    </div>
+                </div>
+
+                <!-- Odbor 3 -->
+                <div class="cat-card">
+                    <div class="cat-content">
+                        <h3>Neurochirurgia</h3>
+                        <p>Technológie kde milimeter znamená obrovský rozdiel. Sme certifikovaným partnerom pokročilých navigačných a mechanických nástrojov.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-large">
+                <a href="#konzultacia" class="btn btn-primary btn-large">Radi s vami prediskutujeme vašu výbavu osobne</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Predaj Spotrebného Materiálu -->
+    <section class="light-section" id="predaj">
+        <div class="container text-center">
+            <div class="section-header">
+                <h2>Predaj zdravotníckeho materiálu</h2>
+                <p>Od sterilizačných roztokov a obalov po spotrebný elektrochirurgický materiál (napr. Bowa príslušenstvo). Postaráme sa o plynulé dopĺňanie vašich zásob podľa aktuálnych potrieb kliniky.</p>
+            </div>
+            <a href="#konzultacia" class="btn btn-outline">Objednať materiál</a>
+        </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip light-section">
+         <div class="container" style="padding-top: 2rem;">
+            <p class="trust-title">Zastupujeme a servisujeme svetové značky</p>
+            <div class="trust-logos">
+                <div class="trust-logo">Richard Wolf</div>
+                <div class="trust-logo">Melag</div>
+                <div class="trust-logo">Bowa</div>
+                <div class="trust-logo">Heinemann</div>
+                <div class="trust-logo">Meiko</div>
+            </div>
+         </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer dark-section" id="kontakt">
+        <div class="container grid grid-4">
+            <div class="footer-col">
+                <div class="logo-text"><strong>MG</strong> Slovakia</div>
+                <p class="footer-desc mt-small">Sme pripravení poskytnúť vám vysokú odbornosť a ľudský prístup od roku 2015.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Odbory</h4>
+                <ul>
+                    <li>Gynekológia</li>
+                    <li>Urológia</li>
+                    <li>Neurochirurgia</li>
+                    <li>Spotrebný sortiment</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kontaktujte Nás</h4>
+                <ul class="contact-list">
+                    <li><a href="mailto:info@mg-slovakia.sk">info@mg-slovakia.sk</a></li>
+                    <li><a href="tel:+421900111222">+421 900 111 222 (Všeobecné informácie)</a></li>
+                    <li><a href="tel:+421900333444">+421 900 333 444 (Servisné krízové číslo)</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" id="konzultacia">
+                <h4>Chcem zaslať podklady</h4>
+                <p class="mt-small" style="font-size: 0.9rem; color: rgba(255,255,255,0.7)">Prezentáciu produktov a ponuku realizujeme vždy prísne individuálne na základe požiadavky konkrétnej kliniky.</p>
+                <a href="mailto:info@mg-slovakia.sk" class="btn btn-outline-light mt-small">Napíšte nám e-mail</a>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 MG-Slovakia s.r.o. Všetky práva vyhradené.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
+
+// JavaScript functionality for MG-Slovakia Main Page
+
+document.addEventListener('DOMContentLoaded', () => {
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Simple sticky header background change
+    const header = document.querySelector('.header');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            header.style.background = 'rgba(248, 240, 232, 0.98)';
+            header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.05)';
+        } else {
+            header.style.background = 'rgba(248, 240, 232, 0.95)';
+            header.style.boxShadow = 'none';
+        }
+    });
+
+    // Intersection Observer for fade-in animations
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    // Apply animation to elements
+    const fadeElements = document.querySelectorAll('.feature-card, .cat-card');
+    fadeElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+        observer.observe(el);
+    });
+});
+
+/* CSS Variables for Brand Identity */
+:root {
+    /* Brand Colors */
+    --color-primary: #373080;   /* Deep Blue / Purple */
+    --color-secondary: #F8F0E8; /* Cream / Bone White */
+    --color-accent-green: #24A681;
+    --color-accent-orange: #F2785C;
+    --color-accent-pink: #05D9D9; 
+
+    /* Typography - Updated as per requirements */
+    --font-heading: 'Marcellus', serif;
+    --font-body: 'Open Sans', sans-serif;
+
+    /* Spacing & Sizes */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 6rem;
+
+    --border-radius: 12px;
+    --border-radius-lg: 20px;
+    
+    --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-body);
+    color: #444;
+    background-color: var(--color-secondary);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .logo-text {
+    font-family: var(--font-heading);
+    font-weight: 400; /* Marcellus looks best regular */
+    letter-spacing: 0.5px;
+}
+
+.btn {
+    font-family: var(--font-body); /* Buttons better stay clean with Open Sans */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-sm);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mt-small { margin-top: var(--spacing-sm); }
+.mt-large { margin-top: var(--spacing-lg); }
+.mb-large { margin-bottom: var(--spacing-lg); }
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px; /* More elegant, sharp corners for medical B2B */
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+.btn-large {
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+}
+
+.btn-primary {
+    background-color: var(--color-accent-green);
+    color: white;
+    box-shadow: 0 4px 14px rgba(36, 166, 129, 0.2);
+}
+
+.btn-primary:hover {
+    background-color: #1a8a68;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(36, 166, 129, 0.3);
+}
+
+.btn-secondary {
+    background-color: var(--color-accent-orange);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #d1634b;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+}
+
+.btn-outline:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.btn-outline-light {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-outline-light:hover {
+    background-color: white;
+    color: var(--color-primary);
+}
+
+/* Sections */
+section {
+    padding: var(--spacing-xl) 0;
+}
+
+.dark-section {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.light-section {
+    background-color: var(--color-secondary);
+}
+
+/* Grid System */
+.grid {
+    display: grid;
+    gap: var(--spacing-md);
+}
+
+@media (min-width: 768px) {
+    .grid-2 { grid-template-columns: repeat(2, 1fr); gap: 3rem; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .grid-4 { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+}
+
+/* Header */
+.header {
+    background: rgba(248, 240, 232, 0.95);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(55, 48, 128, 0.1);
+    padding: 1.25rem 0;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 1.7rem;
+    color: var(--color-primary);
+    font-family: var(--font-body);
+}
+
+.logo-text strong {
+    font-weight: 800;
+    color: var(--color-accent-orange);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+@media (max-width: 900px) {
+    .main-nav {
+        display: none; /* simple mobile nav hide for demo */
+    }
+}
+
+
+.main-nav a {
+    color: var(--color-primary);
+    font-weight: 600;
+    position: relative;
+    font-size: 0.95rem;
+}
+
+.main-nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: var(--color-accent-green);
+    transition: var(--transition);
+}
+
+.main-nav a:hover::after {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    padding-top: 8rem;
+    padding-bottom: 6rem;
+    overflow: hidden;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+@media (min-width: 900px) {
+    .hero-container {
+        grid-template-columns: 1.2fr 1fr;
+    }
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(36, 166, 129, 0.15);
+    color: #4df2bd;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.hero-content h1 {
+    font-size: 3.8rem; /* Marcellus looks smaller, so bumping up */
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 2.5rem;
+    max-width: 550px;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-img {
+    border-radius: var(--border-radius);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    z-index: 2;
+    background: transparent;
+}
+
+.hero-pattern-bg {
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 900px;
+    height: 900px;
+    background-image: 
+        repeating-linear-gradient(45deg, 
+            transparent, 
+            transparent 60px, 
+            rgba(36, 166, 129, 0.03) 60px, 
+            rgba(36, 166, 129, 0.03) 120px);
+    z-index: 1;
+    border-radius: 50%;
+    filter: blur(60px);
+}
+
+/* Trust Strip */
+.trust-strip {
+    background-color: white;
+    padding: 2.5rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.trust-title {
+    text-align: center;
+    color: #888;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.trust-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .trust-logos {
+        gap: 4rem;
+    }
+}
+
+.trust-logo {
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: var(--color-accent-orange);
+    transition: var(--transition);
+    cursor: default;
+}
+
+.trust-logo:hover {
+    color: var(--color-primary);
+    transform: scale(1.05);
+}
+
+/* Value Prop / Features */
+.section-header {
+    margin-bottom: 4rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-header h2 {
+    font-size: 2.8rem;
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.dark-section .section-header h2 {
+    color: white;
+}
+
+.feature-card {
+    background: white;
+    padding: 3rem 2.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+    transition: var(--transition);
+    border: 1px solid rgba(0,0,0,0.04);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(55, 48, 128, 0.06);
+}
+
+.feature-card.active-card {
+    background: var(--color-primary);
+    color: white;
+}
+
+.feature-card.active-card h3 {
+    color: white;
+}
+
+.feature-card.active-card p {
+    color: rgba(255,255,255,0.85);
+}
+
+.feature-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    background-color: var(--color-secondary);
+}
+
+.icon-green { background-color: rgba(36, 166, 129, 0.1); border-left: 3px solid var(--color-accent-green); }
+.icon-orange { background-color: rgba(242, 120, 92, 0.1); border-left: 3px solid var(--color-accent-orange); }
+.icon-pink { background-color: rgba(5, 217, 217, 0.1); border-left: 3px solid var(--color-accent-pink); }
+
+.feature-card h3 {
+    font-size: 1.6rem;
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.feature-card p {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* Odbory (Products replacement) */
+
+.cat-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #443c94; /* Slightly lighter than sections */
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    color: white;
+    transition: var(--transition);
+    border: 1px solid rgba(255,255,255,0.05);
+    padding: 2rem 1rem;
+    text-align: center;
+    min-height: 250px;
+}
+
+.cat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    border-color: var(--color-accent-orange);
+}
+
+.cat-content {
+    padding: 1rem;
+}
+
+.cat-content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.75rem;
+    color: var(--color-accent-green); /* Use brand green for headers here */
+}
+
+.cat-content p {
+    color: rgba(255,255,255,0.8);
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+/* Footer */
+.footer {
+    padding-top: var(--spacing-xl);
+    padding-bottom: var(--spacing-lg);
+}
+.footer-col h4 {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.75rem;
+    color: rgba(255,255,255,0.6);
+    font-size: 0.95rem;
+}
+
+.contact-list li a {
+    color: white;
+}
+
+.contact-list li a:hover {
+    color: var(--color-accent-green);
+}
+
+.footer-desc {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.95rem;
+}
+
+.footer-bottom {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+    color: rgba(255,255,255,0.4);
+    font-size: 0.85rem;
+}
